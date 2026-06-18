@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.urna {
+    display: flex;
+    gap: 20px;
+
+    background-color: rgb(49, 48, 48);
+    color: white;
+
+    padding: 20px;
+    border-radius: 8px;
+
+    box-shadow: 0 4px 8px black;
+}
+
+.display {
+    width: 180px;
+    /* largura do elemento*/
+    padding: 15px;
+    /* distância do conteúdo para a borda do elemento*/
+    background-color: rgb(34, 32, 32);
+    border-radius: 5px;
+    /* arrendodamento da borda do elemento */
+    text-align: center;
+    /*centraliza o texto no meio */
+    display: flex;
+    /*altera o tipo de posicionamento dos elementos */
+    flex-direction: column;
+    /*muda o eixo padrão do display flex */
+    align-items: center;
+
+    /*alinhamento vertical */
+    img {
+        width: 100px;
+        height: 100px;
+        margin-bottom: 10px;
+        border-radius: 5px;
+        object-fit: cover;
+        /* preenche o espaço sem ficar distorcido*/
+
+    }
+}
+
+.num-input {
+    width: 80px;
+    margin-bottom: 10px;
+    font-size: 1.5em;
+    text-align: center;
+    color: white;
+    background-color: rgb(53, 47, 47);
+    border: none;
+    outline: none;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+
+}
+
+.btn,
+.btn-action {
+    padding: 10px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+.btn {
+    background-color: grey;
+    font-size: 1em;
+    transition: 0.2s;
+
+
+}
+
+.btn:hover {
+    background-color: rgb(2, 97, 57);
+    scale: 1.1;
+
+}
+
+.btn-action-group {
+    display: flex;
+    gap: 5px;
+    margin-top: 10px;
+    justify-content: space-between;
+
+}
+
+.btn-action {
+    font-size: 0.9em;
+    transition: 0.2s;
+    font-weight: 600;
+
+}
+
+
+.btn-action:hover {
+    scale: 1.1;
+
+}
+
+.branco {
+    background-color: white;
+    color: black;
+
+}
+.corrige {
+    background-color:red;
+        color: black;
+}
+.Confirma {
+    background-color:rgb(3, 172, 3);
+     color: black;
+
+}
